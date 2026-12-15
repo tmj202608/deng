@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="7aVjT|*?imK/##9^x|T3" x="0" y="0"></block><block type="device_forever" id="OOz0BK%0U?ll#A5X~XKc" x="205" y="0"><statement name="HANDLER"><block type="music_playable_play" id="Ir~ivJn0DP:wR~]^bI.8"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="VVtTc#5qC1T2K8d+h#!H"><value name="melody"><shadow type="melody_editor" id="yX-a3o2ybL)9#U=dbC8*"><field name="melody">"- - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id=";[s,olV=%{FS26#JtC}o"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value><next><block type="device_show_leds" id="N8km}NWE08$0)~@|pJ%c"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # . # . 
+        . . # . . 
+        . . . . .
+        `</field></block></next></block></statement></block></xml>
